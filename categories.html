@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Categories | Chronicles of History</title>
+  <meta name="description" content="Browse all article categories on Chronicles of History: Ancient History, Medieval, Modern History, and World Wars.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="reading-progress"></div>
+
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon"><i class="fa-solid fa-scroll"></i></div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-title">Chronicles</span>
+          <span class="nav-logo-subtitle">of History</span>
+        </div>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="categories.html" class="active">Categories</a></li>
+        <li><a href="categories/ancient-history.html">Ancient</a></li>
+        <li><a href="categories/medieval.html">Medieval</a></li>
+        <li><a href="categories/world-wars.html">World Wars</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="nav-mobile">
+      <a href="index.html">Home</a>
+      <a href="categories.html">Categories</a>
+      <a href="categories/ancient-history.html">Ancient History</a>
+      <a href="categories/medieval.html">Medieval</a>
+      <a href="categories/modern-history.html">Modern History</a>
+      <a href="categories/world-wars.html">World Wars</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <p class="page-header-eyebrow"><i class="fa-solid fa-bookmark"></i> &nbsp;Browse by Era</p>
+      <h1 class="page-header-title">All Categories</h1>
+      <p class="page-header-subtitle">Four millennia of recorded history, organised for the curious reader</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="categories-grid" style="grid-template-columns: repeat(2,1fr); gap: var(--space-8);">
+
+        <a href="categories/ancient-history.html" class="category-card" style="padding: var(--space-12); gap: var(--space-4);">
+          <div class="category-card-icon" style="width:72px; height:72px; font-size:2rem;"><i class="fa-solid fa-landmark"></i></div>
+          <span class="category-card-title" style="font-size:var(--text-2xl);">Ancient History</span>
+          <span class="category-card-count">3 articles</span>
+          <p class="category-card-desc" style="font-size:var(--text-base); max-width:400px;">Greece, Rome, Persia, Egypt and the civilisations that laid the foundations of the modern world. From the Greek city-states that invented democracy to the Roman Empire that codified law, the ancient world's achievements echo through every subsequent age.</p>
+          <span style="color:var(--color-accent-red); font-size:var(--text-sm); font-weight:600; margin-top: var(--space-2);">Browse Articles <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="categories/medieval.html" class="category-card" style="padding: var(--space-12); gap: var(--space-4);">
+          <div class="category-card-icon" style="width:72px; height:72px; font-size:2rem;"><i class="fa-solid fa-chess-rook"></i></div>
+          <span class="category-card-title" style="font-size:var(--text-2xl);">Medieval</span>
+          <span class="category-card-count">2 articles</span>
+          <p class="category-card-desc" style="font-size:var(--text-base); max-width:400px;">Kingdoms, crusades, plagues, and the long millennium between Rome's fall and the Renaissance. The so-called "Dark Ages" were anything but dark — they gave us Gothic cathedrals, universities, common law, and the political structures that underlie modern Europe.</p>
+          <span style="color:var(--color-accent-red); font-size:var(--text-sm); font-weight:600; margin-top: var(--space-2);">Browse Articles <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="categories/modern-history.html" class="category-card" style="padding: var(--space-12); gap: var(--space-4);">
+          <div class="category-card-icon" style="width:72px; height:72px; font-size:2rem;"><i class="fa-solid fa-globe"></i></div>
+          <span class="category-card-title" style="font-size:var(--text-2xl);">Modern History</span>
+          <span class="category-card-count">1 article</span>
+          <p class="category-card-desc" style="font-size:var(--text-base); max-width:400px;">Revolutions, empires, industrialisation, and the making of the contemporary world from 1500 onward. The Reformation, the Age of Exploration, the Scientific Revolution, and the great democratic experiments that define the modern political order.</p>
+          <span style="color:var(--color-accent-red); font-size:var(--text-sm); font-weight:600; margin-top: var(--space-2);">Browse Articles <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="categories/world-wars.html" class="category-card" style="padding: var(--space-12); gap: var(--space-4);">
+          <div class="category-card-icon" style="width:72px; height:72px; font-size:2rem;"><i class="fa-solid fa-shield-halved"></i></div>
+          <span class="category-card-title" style="font-size:var(--text-2xl);">World Wars</span>
+          <span class="category-card-count">1 article</span>
+          <p class="category-card-desc" style="font-size:var(--text-base); max-width:400px;">The two global conflicts of the twentieth century that redrew the map of the world, ended empires, and cost eighty million lives. From the trenches of the Western Front to the Pacific Theatre, these conflicts reshaped every subsequent decade.</p>
+          <span style="color:var(--color-accent-red); font-size:var(--text-sm); font-weight:600; margin-top: var(--space-2);">Browse Articles <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand-name"><i class="fa-solid fa-scroll"></i> Chronicles of History</p>
+          <p class="footer-brand-tagline">Exploring the human story, one era at a time.</p>
+          <p class="footer-brand-desc">Long-form, rigorously researched articles on the events, people, and forces that have shaped civilisation.</p>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Articles</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="articles/fall-of-rome.html">Fall of Rome</a></li>
+            <li><a href="articles/black-death.html">The Black Death</a></li>
+            <li><a href="articles/battle-of-thermopylae.html">Thermopylae</a></li>
+            <li><a href="articles/magna-carta.html">Magna Carta</a></li>
+            <li><a href="articles/d-day-normandy.html">D-Day 1944</a></li>
+            <li><a href="articles/silk-road.html">The Silk Road</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Categories</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="categories/ancient-history.html">Ancient History</a></li>
+            <li><a href="categories/medieval.html">Medieval</a></li>
+            <li><a href="categories/modern-history.html">Modern History</a></li>
+            <li><a href="categories/world-wars.html">World Wars</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Site</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="categories.html">All Categories</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 Chronicles of History.</span>
+        <span>Written with scholarly care &mdash; <i class="fa-solid fa-scroll" style="color:var(--color-accent-gold)"></i></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
